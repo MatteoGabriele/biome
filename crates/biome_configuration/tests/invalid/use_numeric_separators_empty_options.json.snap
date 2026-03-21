@@ -1,0 +1,56 @@
+---
+source: crates/biome_configuration/tests/spec_tests.rs
+expression: use_numeric_separators_empty_options.json
+---
+use_numeric_separators_empty_options.json:9:17 deserialize ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × At least one field between minimumDigits and groupLength must be set for binary. Set one of those fields, or remove the entire object if you want to use the default options.
+  
+     7 │ 					"level": "error",
+     8 │ 					"options": {
+   > 9 │ 						"binary": {},
+       │ 						          ^^
+    10 │ 						"octal": {},
+    11 │ 						"decimal": {},
+  
+
+
+
+use_numeric_separators_empty_options.json:10:16 deserialize ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × At least one field between minimumDigits and groupLength must be set for octal. Set one of those fields, or remove the entire object if you want to use the default options.
+  
+     8 │ 					"options": {
+     9 │ 						"binary": {},
+  > 10 │ 						"octal": {},
+       │ 						         ^^
+    11 │ 						"decimal": {},
+    12 │ 						"hexadecimal": {}
+  
+
+
+
+use_numeric_separators_empty_options.json:11:18 deserialize ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × At least one field between minimumDigits and groupLength must be set for decimal. Set one of those fields, or remove the entire object if you want to use the default options.
+  
+     9 │ 						"binary": {},
+    10 │ 						"octal": {},
+  > 11 │ 						"decimal": {},
+       │ 						           ^^
+    12 │ 						"hexadecimal": {}
+    13 │ 					}
+  
+
+
+
+use_numeric_separators_empty_options.json:12:22 deserialize ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × At least one field between minimumDigits and groupLength must be set for hexadecimal. Set one of those fields, or remove the entire object if you want to use the default options.
+  
+    10 │ 						"octal": {},
+    11 │ 						"decimal": {},
+  > 12 │ 						"hexadecimal": {}
+       │ 						               ^^
+    13 │ 					}
+    14 │ 				}
